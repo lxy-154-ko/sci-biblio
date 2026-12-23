@@ -1,0 +1,18 @@
+metric,value
+tool,SciBiblio
+version,1.0.0
+year_range,2020-2025
+rows_loaded,150
+rows_clean,150
+invalid_title,0
+invalid_year,0
+outside_year_range,0
+duplicates_removed,0
+total_citations,9853
+mean_citations,65.69
+median_citations,38.0
+maximum_citations,800
+unique_keywords,259
+cooccurrence_edges,76
+top_keyword,electric vehicle
+top_keyword_document_count,143

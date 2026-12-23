@@ -1,0 +1,77 @@
+keyword_a,keyword_b,weight
+electric vehicle,supply chain,78
+battery (electricity),electric vehicle,70
+circular economy,electric vehicle,42
+battery (electricity),supply chain,36
+battery (electricity),circular economy,23
+electric vehicle,sustainability,22
+electric vehicle,reuse,17
+automotive industry,electric vehicle,16
+electric vehicle,subsidy,16
+battery (electricity),reuse,15
+electric vehicle,remanufacturing,15
+battery (electricity),remanufacturing,14
+battery (electricity),sustainability,14
+electric vehicle,waste management,14
+subsidy,supply chain,14
+supply chain,sustainability,14
+electric vehicle,life-cycle assessment,13
+electric vehicle,reverse logistics,13
+circular economy,supply chain,11
+electric vehicle,electrification,11
+electric vehicle,greenhouse gas,11
+battery (electricity),life-cycle assessment,10
+automotive industry,supply chain,9
+remanufacturing,supply chain,9
+automotive industry,battery (electricity),8
+battery (electricity),electrification,8
+battery (electricity),waste management,8
+circular economy,sustainability,8
+electric vehicle,electricity,8
+battery (electricity),subsidy,7
+circular economy,life-cycle assessment,7
+circular economy,reuse,7
+battery (electricity),greenhouse gas,6
+battery (electricity),reverse logistics,6
+greenhouse gas,supply chain,6
+reuse,sustainability,6
+circular economy,waste management,5
+life-cycle assessment,sustainability,5
+remanufacturing,reuse,5
+remanufacturing,sustainability,5
+reuse,supply chain,5
+reverse logistics,supply chain,5
+automotive industry,circular economy,4
+automotive industry,electricity,4
+automotive industry,electrification,4
+battery (electricity),electricity,4
+circular economy,electrification,4
+circular economy,remanufacturing,4
+electricity,electrification,4
+electricity,sustainability,4
+remanufacturing,reverse logistics,4
+remanufacturing,subsidy,4
+automotive industry,reuse,3
+electrification,supply chain,3
+electrification,sustainability,3
+life-cycle assessment,supply chain,3
+subsidy,sustainability,3
+automotive industry,remanufacturing,2
+automotive industry,reverse logistics,2
+automotive industry,subsidy,2
+automotive industry,sustainability,2
+circular economy,electricity,2
+circular economy,greenhouse gas,2
+circular economy,reverse logistics,2
+electricity,greenhouse gas,2
+electricity,reuse,2
+electricity,subsidy,2
+electricity,supply chain,2
+electrification,reuse,2
+electrification,waste management,2
+greenhouse gas,life-cycle assessment,2
+greenhouse gas,waste management,2
+life-cycle assessment,remanufacturing,2
+life-cycle assessment,reuse,2
+reuse,reverse logistics,2
+reuse,waste management,2
