@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scibiblio"
+version = "1.0.0"
+description = "Reproducible bibliographic analysis for new-energy-vehicle supply-chain research"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Graduate Course Project" }]
+dependencies = [
+  "matplotlib>=3.8,<4",
+  "networkx>=3.2,<4",
+  "pandas>=2.1,<4",
+  "PyYAML>=6.0,<7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+docs = [
+  "Pillow>=10,<14",
+  "python-docx>=1.1,<2",
+  "reportlab>=4,<5",
+]
+
+[project.scripts]
+scibiblio = "scibiblio.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+pythonpath = ["src"]
+
