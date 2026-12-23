@@ -1,0 +1,92 @@
+{
+  "tool": "SciBiblio",
+  "version": "1.0.0",
+  "cleaning": {
+    "rows_loaded": 150,
+    "invalid_title": 0,
+    "invalid_year": 0,
+    "outside_year_range": 0,
+    "duplicates_removed": 0,
+    "rows_clean": 150
+  },
+  "year_range": [
+    2020,
+    2025
+  ],
+  "citation_statistics": {
+    "total": 9853,
+    "mean": 65.69,
+    "median": 38.0,
+    "maximum": 800
+  },
+  "keyword_statistics": {
+    "unique_keywords": 259,
+    "top_keywords": [
+      {
+        "keyword": "electric vehicle",
+        "document_count": 143
+      },
+      {
+        "keyword": "supply chain",
+        "document_count": 81
+      },
+      {
+        "keyword": "battery (electricity)",
+        "document_count": 72
+      },
+      {
+        "keyword": "circular economy",
+        "document_count": 45
+      },
+      {
+        "keyword": "sustainability",
+        "document_count": 25
+      },
+      {
+        "keyword": "reuse",
+        "document_count": 19
+      },
+      {
+        "keyword": "automotive industry",
+        "document_count": 18
+      },
+      {
+        "keyword": "remanufacturing",
+        "document_count": 16
+      },
+      {
+        "keyword": "subsidy",
+        "document_count": 16
+      },
+      {
+        "keyword": "life-cycle assessment",
+        "document_count": 14
+      },
+      {
+        "keyword": "waste management",
+        "document_count": 14
+      },
+      {
+        "keyword": "greenhouse gas",
+        "document_count": 13
+      },
+      {
+        "keyword": "reverse logistics",
+        "document_count": 13
+      },
+      {
+        "keyword": "electrification",
+        "document_count": 11
+      },
+      {
+        "keyword": "electricity",
+        "document_count": 9
+      }
+    ],
+    "cooccurrence_edges": 76
+  },
+  "notes": [
+    "This is a curated high-citation sample, not a complete bibliographic census.",
+    "Keyword co-occurrence is based on OpenAlex concepts and is descriptive only."
+  ]
+}
