@@ -1,0 +1,84 @@
+{
+  "source": "OpenAlex API",
+  "retrieved_on": "2026-12-23",
+  "publication_years": [
+    2020,
+    2025
+  ],
+  "document_type": "article",
+  "concept_filter": {
+    "vehicle_required": {
+      "id": "C2776422217",
+      "name": "Electric vehicle"
+    },
+    "supply_related_one_of": [
+      {
+        "id": "C108713360",
+        "name": "Supply chain"
+      },
+      {
+        "id": "C2777448596",
+        "name": "Circular economy"
+      },
+      {
+        "id": "C548081761",
+        "name": "Waste management"
+      },
+      {
+        "id": "C526921623",
+        "name": "Automotive industry"
+      }
+    ]
+  },
+  "sort_within_each_year": "cited_by_count:desc",
+  "year_stratified_quota": 25,
+  "topic_screen": "The API filter requires an Electric vehicle concept and at least one supply-related concept. A local screen then keeps records with explicit vehicle and supply-chain signals in the title or concepts; hydrogen, ammonia, supercapacitor, solar, wind, and nuclear title matches are excluded.",
+  "queries": [
+    {
+      "year": 2020,
+      "matched_works": 244,
+      "downloaded": 200,
+      "after_topic_screen": 21,
+      "request_url": "https://api.openalex.org/works?filter=concepts.id%3AC2776422217%2Cconcepts.id%3AC108713360%7CC2777448596%7CC548081761%7CC526921623%2Cfrom_publication_date%3A2020-01-01%2Cto_publication_date%3A2020-12-31%2Ctype%3Aarticle&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cauthorships%2Cconcepts%2Ccited_by_count%2Cprimary_location%2Ctype"
+    },
+    {
+      "year": 2021,
+      "matched_works": 300,
+      "downloaded": 200,
+      "after_topic_screen": 18,
+      "request_url": "https://api.openalex.org/works?filter=concepts.id%3AC2776422217%2Cconcepts.id%3AC108713360%7CC2777448596%7CC548081761%7CC526921623%2Cfrom_publication_date%3A2021-01-01%2Cto_publication_date%3A2021-12-31%2Ctype%3Aarticle&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cauthorships%2Cconcepts%2Ccited_by_count%2Cprimary_location%2Ctype"
+    },
+    {
+      "year": 2022,
+      "matched_works": 350,
+      "downloaded": 200,
+      "after_topic_screen": 24,
+      "request_url": "https://api.openalex.org/works?filter=concepts.id%3AC2776422217%2Cconcepts.id%3AC108713360%7CC2777448596%7CC548081761%7CC526921623%2Cfrom_publication_date%3A2022-01-01%2Cto_publication_date%3A2022-12-31%2Ctype%3Aarticle&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cauthorships%2Cconcepts%2Ccited_by_count%2Cprimary_location%2Ctype"
+    },
+    {
+      "year": 2023,
+      "matched_works": 396,
+      "downloaded": 200,
+      "after_topic_screen": 26,
+      "request_url": "https://api.openalex.org/works?filter=concepts.id%3AC2776422217%2Cconcepts.id%3AC108713360%7CC2777448596%7CC548081761%7CC526921623%2Cfrom_publication_date%3A2023-01-01%2Cto_publication_date%3A2023-12-31%2Ctype%3Aarticle&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cauthorships%2Cconcepts%2Ccited_by_count%2Cprimary_location%2Ctype"
+    },
+    {
+      "year": 2024,
+      "matched_works": 340,
+      "downloaded": 200,
+      "after_topic_screen": 53,
+      "request_url": "https://api.openalex.org/works?filter=concepts.id%3AC2776422217%2Cconcepts.id%3AC108713360%7CC2777448596%7CC548081761%7CC526921623%2Cfrom_publication_date%3A2024-01-01%2Cto_publication_date%3A2024-12-31%2Ctype%3Aarticle&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cauthorships%2Cconcepts%2Ccited_by_count%2Cprimary_location%2Ctype"
+    },
+    {
+      "year": 2025,
+      "matched_works": 626,
+      "downloaded": 200,
+      "after_topic_screen": 77,
+      "request_url": "https://api.openalex.org/works?filter=concepts.id%3AC2776422217%2Cconcepts.id%3AC108713360%7CC2777448596%7CC548081761%7CC526921623%2Cfrom_publication_date%3A2025-01-01%2Cto_publication_date%3A2025-12-31%2Ctype%3Aarticle&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cauthorships%2Cconcepts%2Ccited_by_count%2Cprimary_location%2Ctype"
+    }
+  ],
+  "records_after_merge": 1200,
+  "records_after_topic_screen": 219,
+  "records_saved": 150,
+  "selection_note": "The query used concept IDs rather than full text. After de-duplication and transparent title/concept screening, the most cited records were retained with a year-stratified quota. This is a curated sample, not a complete census of the field."
+}
