@@ -1,0 +1,75 @@
+input:
+  path: data/sample/openalex_nev_supply_chain_sample.csv
+  required_columns:
+    - id
+    - doi
+    - title
+    - publication_year
+    - authors
+    - concepts
+    - cited_by_count
+    - source
+    - type
+    - openalex_url
+    - retrieved_on
+
+processing:
+  min_year: 2020
+  max_year: 2025
+  keyword_stopwords:
+    - computer science
+    - engineering
+    - business
+    - economics
+    - environmental science
+    - political science
+    - mathematics
+    - psychology
+    - biology
+    - chemistry
+    - medicine
+    - artificial intelligence
+    - machine learning
+    - automotive engineering
+    - environmental economics
+    - industrial organization
+    - marketing
+    - power (physics)
+    - production (economics)
+    - profit (economics)
+    - physics
+    - quantum mechanics
+    - government (linguistics)
+    - lithium (medication)
+    - mathematical optimization
+    - context (archaeology)
+    - process (computing)
+    - resource (disambiguation)
+    - chain (unit)
+    - work (physics)
+    - order (exchange)
+    - competition (biology)
+    - dominance (genetics)
+    - key (lock)
+    - loop (graph theory)
+    - range (aeronautics)
+    - reduction (mathematics)
+    - robustness (evolution)
+    - set (abstract data type)
+    - field (mathematics)
+    - benchmark (surveying)
+
+analysis:
+  top_n_keywords: 15
+  min_pair_count: 2
+
+visualization:
+  dpi: 180
+  random_seed: 42
+
+output:
+  root: results
+  figures_dir: figures
+  tables_dir: tables
+  log_file: run.log
+
