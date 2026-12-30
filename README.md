@@ -57,9 +57,9 @@ sci-biblio/
 ├── LICENSE
 ├── pyproject.toml
 ├── requirements.txt
+├── config.example.yaml
 ├── configs/
-│   ├── default.yaml
-│   └── config.example.yaml
+│   └── default.yaml
 ├── data/sample/
 │   ├── openalex_nev_supply_chain_sample.csv
 │   └── openalex_query_metadata.json
@@ -198,12 +198,29 @@ python -m pytest -q
 
 ## 10. AI 使用
 
-AI 辅助了代码骨架、接口验证、异常排查和文档整理。真实提示词、建议采纳/拒绝理由以及一次检索字段修正记录在 [AI_USAGE.md](AI_USAGE.md)。AI 不能替代对数据来源、代码运行结果和学术结论的人工核验。
+本项目明确记录的生成式 AI 工具为 **OpenAI Codex（GPT-5）**，用于需求梳理、代码骨架、接口验证、测试设计、异常排查和文档整理。真实提示词、建议采纳/拒绝理由以及检索字段修正记录在 [AI_USAGE.md](AI_USAGE.md)。AI 不能替代对数据来源、代码运行结果和学术结论的人工核验。
 
 ## 11. Git 与提交
 
 仓库使用小步提交记录开发过程，包含功能分支和合并记录，最终版本标记为 `v1.0`。完整命令和提交图见 [GIT_HISTORY.md](GIT_HISTORY.md)。
 
-## 12. 许可证
+## 12. 常见问题与已知限制
+
+### 常见问题
+
+- **提示 `No module named scibiblio`**：确认已激活虚拟环境，并在项目根目录执行 `python -m pip install -e ".[dev]"`；随后从项目根目录运行 CLI。
+- **测试无法收集或找不到 `tests/`**：确认当前目录是包含 `pyproject.toml` 的项目根目录，再执行 `python -m pytest -q`。
+- **重新运行后 `results/` 内容被覆盖**：这是预期行为。完整结果由当前配置、样例数据和代码重新生成，不依赖手工修改。
+- **重新抓取 OpenAlex 出现 429 或网络错误**：正式分析和测试可直接使用提交的 CSV；需要刷新数据时，等待后重新运行抓取脚本，并核对 `openalex_query_metadata.json`。
+- **中文报告生成失败或字体异常**：先执行 `python -m pip install -e ".[dev,docs]"`，再运行 `python scripts/build_report.py`。当前报告脚本使用 Windows 系统宋体/黑体；其他操作系统需先在脚本中改用本机已安装的中文字体文件。
+
+### 已知限制
+
+- 样本只来自 OpenAlex，不能代表整个新能源汽车供应链研究领域。
+- 高引用排序更有利于发表较早的论文，年度样本量还受到分层配额影响。
+- OpenAlex concepts 不等同于作者关键词，共现关系只表示标签共同出现，不证明因果关系。
+- 网络抓取结果会受到数据库更新和检索日期影响；固定快照用于保证本项目结果可重复。
+
+## 13. 许可证
 
 代码使用 MIT License，见 [LICENSE](LICENSE)。OpenAlex 数据的再分发和使用应同时遵守其服务条款和引用要求。
