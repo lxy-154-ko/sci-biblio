@@ -31,6 +31,7 @@ class RunPaths:
 class AppConfig:
     """Validated application configuration."""
 
+    project_root: Path
     input_path: Path
     required_columns: tuple[str, ...]
     min_year: int
@@ -142,6 +143,7 @@ def load_config(config_path: Path | str, project_root: Path | str | None = None)
     log_file = _resolve_path(output["log_file"], output_root, "output.log_file")
 
     return AppConfig(
+        project_root=root,
         input_path=_resolve_path(input_cfg["path"], root, "input.path"),
         required_columns=tuple(item.strip() for item in required_columns),
         min_year=min_year,

@@ -67,5 +67,6 @@ def test_config_accepts_seed_boundary_and_resolves_paths(tmp_path: Path) -> None
     loaded = load_config(path, project_root=tmp_path)
 
     assert loaded.random_seed == 0
+    assert loaded.project_root == tmp_path.resolve()
     assert loaded.input_path == (tmp_path / "data.csv").resolve()
     assert loaded.paths.figures == (tmp_path / "results" / "figures").resolve()

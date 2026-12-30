@@ -1,7 +1,7 @@
-2026-12-23 16:38:33 | INFO | SciBiblio started with configuration: configs\default.yaml
-2026-12-23 16:38:33 | INFO | Loading input data: C:\Users\ASUS\Documents\Codex\2026-12-23\new-chat\outputs\sci-biblio\data\sample\openalex_nev_supply_chain_sample.csv
-2026-12-23 16:38:33 | INFO | Cleaning complete: loaded=150, clean=150, duplicate=0, outside_year=0
-2026-12-23 16:38:33 | INFO | Running analysis: top_n=15, min_pair_count=2
-2026-12-23 16:38:33 | INFO | Wrote 7 table/result files.
-2026-12-23 16:38:34 | INFO | Wrote 4 figures.
-2026-12-23 16:38:34 | INFO | Analysis complete: 150 records, top concept=electric vehicle
+2026-12-30 17:43:13 | INFO | SciBiblio started with configuration: configs\default.yaml
+2026-12-30 17:43:13 | INFO | Loading input data: data/sample/openalex_nev_supply_chain_sample.csv
+2026-12-30 17:43:13 | INFO | Cleaning complete: loaded=150, clean=150, duplicate=0, outside_year=0
+2026-12-30 17:43:13 | INFO | Running analysis: top_n=15, min_pair_count=2
+2026-12-30 17:43:13 | INFO | Wrote 7 table/result files.
+2026-12-30 17:43:14 | INFO | Wrote 4 figures.
+2026-12-30 17:43:14 | INFO | Analysis complete: 150 records, top concept=electric vehicle

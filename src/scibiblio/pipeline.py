@@ -102,11 +102,23 @@ def _write_tables(
     return written
 
 
+def _display_path(path: Path, project_root: Path) -> str:
+    """Return a portable path for logs without exposing external directories."""
+
+    try:
+        return path.relative_to(project_root).as_posix()
+    except ValueError:
+        return f"<external>/{path.name}"
+
+
 def run_pipeline(config: AppConfig, logger: logging.Logger) -> RunResult:
     """Execute data loading, cleaning, analysis, export, and visualization."""
 
     config.paths.create()
-    logger.info("Loading input data: %s", config.input_path)
+    logger.info(
+        "Loading input data: %s",
+        _display_path(config.input_path, config.project_root),
+    )
     raw = load_records(config.input_path, config.required_columns)
 
     dataset = BibliographicDataset(raw).clean(
